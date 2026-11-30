@@ -1,0 +1,22 @@
+      +--------------------------------------------------+
+      |                                                  |
+      |  A problem has been detected and Windows has     |
+      |  been asked to tell a joke.                      |
+      |                                                  |
+      |  THIS IS NOT A REAL CRASH.                       |
+      |  No process was stopped. No file was changed.    |
+      |                                                  |
+      |  *** STOP: 0xEGG00001 (EASTER_EGG_NOT_A_BUGCHECK)|
+      |                                                  |
+      |  If this is the first time you have seen this    |
+      |  screen, that is because this greeting printed   |
+      |  it. Your kernel is not involved.                |
+      |                                                  |
+      |  Technical information:                          |
+      |                                                  |
+      |  *** hello.sys - Address 0x0000BEEF              |
+      |                                                  |
+      |       Collecting joke data. It will not be saved.|
+      |       You may now continue your day.             |
+      |                                                  |
+      +--------------------------------------------------+

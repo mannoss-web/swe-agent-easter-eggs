@@ -1,0 +1,3 @@
+Telnet Star Wars
+Any computer with a telnet client, including the client that shipped with Windows
+Run telnet towel.blinkenlights.nl. When that host accepts the connection it plays an ASCII animation of Star Wars Episode IV drawn by Simon Jansen. Towel nods to The Hitchhiker's Guide to the Galaxy, and blinkenlights is an old hacker joke. This is not a Microsoft feature. Windows Vista and later leave the Telnet Client turned off until you enable it, and the server is not always reachable. These hello scripts do not connect anywhere.

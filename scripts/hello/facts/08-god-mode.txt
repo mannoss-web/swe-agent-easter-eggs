@@ -1,0 +1,3 @@
+God Mode folder
+Windows Vista and later, including Windows 7, 8, 10, and 11. Not Windows XP.
+Create a new empty folder and name it GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}. Any words can stand in front of the dot; the GUID opens the All Tasks view of Control Panel, nicknamed God Mode. The icon changes to Control Panel and lists settings tasks in one place. Do not create this folder on 64-bit Windows Vista: Explorer is known to crash until the folder is removed. On some Windows 10 and Windows 11 builds the new name displays blank, and the shortcut still opens.

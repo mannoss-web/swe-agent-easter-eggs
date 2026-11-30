@@ -1,0 +1,3 @@
+Excel 95 Hall of Tortured Souls
+Excel 95 (version 7.0, in Office 95)
+Open a blank workbook, select all of row 95, and press Tab so column B is the active cell. Open Help, then About Microsoft Excel. Hold Ctrl+Alt+Shift and click the Tech Support button. A window titled Hall of Tortured Souls opens, a Doom-style hallway. Arrow keys move, C looks down, and D looks up. Face the wall behind the start and type excelkfa to open a path to developer portraits and the credits. Later Excel releases do not include it.

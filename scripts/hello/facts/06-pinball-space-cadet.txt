@@ -1,0 +1,3 @@
+3D Pinball Space Cadet hidden test
+3D Pinball for Windows - Space Cadet, in Plus! for Windows 95 and bundled with Windows NT 4.0, Windows 2000, Windows Me, and Windows XP
+During a game, type hidden test in lowercase, including the space. A debug mode sticks the ball to the mouse pointer so you can drag it around the table. Space Cadet is the table Microsoft licensed from Full Tilt! Pinball. Windows Vista and later do not include the game.

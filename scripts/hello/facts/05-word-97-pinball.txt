@@ -1,0 +1,3 @@
+Word 97 pinball
+Word 97 (in Office 97)
+In a new document type Blue with a capital B, select that word, and in Format then Font set the style to Bold and the color to Blue. Type one space after the word. Open Help, then About Microsoft Word, hold Ctrl+Shift, and click the Word logo. Z is the left flipper, M is the right flipper, and Esc returns to the document. Developer names scroll beside the table.

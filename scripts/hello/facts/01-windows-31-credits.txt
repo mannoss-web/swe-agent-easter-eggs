@@ -1,0 +1,3 @@
+Windows 3.1 developer credits
+Windows 3.1 and Windows for Workgroups 3.1
+Hold Ctrl+Shift, open Help then About Program Manager, and double-click the Windows flag logo. Click OK and repeat that sequence: a waving flag appears, and the next time a caricature of Bill Gates, Steve Ballmer, Brad Silverberg, or a teddy bear stands beside scrolling developer names. The same About-box steps are reported in other programs that shipped with Windows 3.1. Reports for Windows for Workgroups 3.11 describe fewer of these scenes.

@@ -1,0 +1,3 @@
+Excel 97 flight simulator
+Excel 97 (version 8.0, in Office 97)
+On a blank worksheet press F5, go to the range X97:L97, and press Tab so M97 is active. Hold Ctrl+Shift and click the Chart Wizard button on the toolbar. You fly over a landscape: steer with the mouse, and use the mouse buttons to move forward and back. A distant obelisk scrolls the Excel credits. Esc leaves the flight. If DirectDraw is unavailable, Excel shows those credits as text instead of the flight. Later Excel releases do not include it.
