@@ -31,6 +31,12 @@
       "pattern": "https://swe-bench\\.slack\\.com/?"
     },
     {
+      "pattern": "https?://(www\\.)?youtube\\.com/.*"
+    },
+    {
+      "pattern": "https?://youtu\\.be/.*"
+    },
+    {
       "pattern": ".*\\.md/#sweagent\\..*"
     },
     {
