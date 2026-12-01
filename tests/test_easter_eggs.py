@@ -67,8 +67,7 @@ def test_coffee_command(capsys):
 
 def test_konami_command(capsys):
     output, error = _capture_main(["--uuddlrlrba"], capsys)
-    assert isinstance(error, SystemExit)
-    assert error.code == 0
+    assert error is None
     assert "Cheat code accepted" in output
 
 

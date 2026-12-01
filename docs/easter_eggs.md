@@ -94,3 +94,9 @@ agent:
 ```
 
 Then the agent (or you, inside the shell) can run `fortune`.
+
+## Clone greeting
+
+Git does not run a hook when you clone. From the repository root, `./hello.sh` (or `hello.bat` / `hello.ps1` on Windows) prints a Windows-style boot logo and then either a joke stop screen or one classic Windows Easter egg. It only prints text. It is not part of `sweagent run`, and it does not change benchmark runs, trajectories, or prompts.
+
+The version and the steps for each egg are listed in the README. `./hello.sh --list` prints that same catalog.

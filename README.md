@@ -58,6 +58,86 @@ Read our [documentation][docs] to learn more:
 
 [docs]: https://swe-agent.com
 
+## Say hello after you clone
+
+Git does not run scripts when you clone, so this greeting waits until you ask for it. It only prints text: a Windows 95-style boot logo, then either a joke stop screen or one classic Windows Easter egg. It does not change settings, write files, install anything, or open a network connection.
+
+```bash
+git clone https://github.com/mannoss-web/swe-agent-easter-eggs.git && cd swe-agent-easter-eggs && ./hello.sh
+```
+
+Windows Command Prompt:
+
+```bat
+git clone https://github.com/mannoss-web/swe-agent-easter-eggs.git && cd swe-agent-easter-eggs && hello.bat
+```
+
+Windows PowerShell (the execution-policy flag applies only to that process):
+
+```powershell
+git clone https://github.com/mannoss-web/swe-agent-easter-eggs.git; Set-Location swe-agent-easter-eggs; powershell -NoProfile -ExecutionPolicy Bypass -File .\hello.ps1
+```
+
+`./hello.sh --list` prints the whole catalog below. `--boot`, `--bsod`, and `--fact` pick one screen. `hello.bat` and `hello.ps1` take the same flags. With no arguments you get the logo and then either the joke screen or one egg.
+
+## Windows Easter eggs
+
+Real eggs, with the version they belong to and the steps that open them. Later releases removed most of these. Nothing in this list is launched by the hello scripts; those scripts only describe them. The same notes live in `scripts/hello/facts`, which is what the greeting reads.
+
+### Windows 3.1 developer credits
+
+Windows 3.1 and Windows for Workgroups 3.1.
+
+Hold Ctrl+Shift, open Help then About Program Manager, and double-click the Windows flag logo. Click OK and repeat that sequence: a waving flag appears, and the next time a caricature of Bill Gates, Steve Ballmer, Brad Silverberg, or a teddy bear stands beside scrolling developer names. The same About-box steps are reported in other programs that shipped with Windows 3.1. Reports for Windows for Workgroups 3.11 describe fewer of these scenes.
+
+### Windows 95 Product Team credits
+
+Windows 95 (original shell; also early Windows NT 4.0 builds).
+
+Create a new folder and rename it, in this order and with this exact spelling: and now, the moment you've all been waiting for -- then we proudly present for your viewing pleasure -- then The Microsoft Windows 95 Product Team! Open the folder. Names float on a blue background while music plays. It stops working after the Internet Explorer 4 desktop update replaces the shell. Early NT 4.0 builds use NT in place of 95 in the last name.
+
+### Excel 95 Hall of Tortured Souls
+
+Excel 95 (version 7.0, in Office 95).
+
+Open a blank workbook, select all of row 95, and press Tab so column B is the active cell. Open Help, then About Microsoft Excel. Hold Ctrl+Alt+Shift and click the Tech Support button. A window titled Hall of Tortured Souls opens, a Doom-style hallway. Arrow keys move, C looks down, and D looks up. Face the wall behind the start and type excelkfa to open a path to developer portraits and the credits. Later Excel releases do not include it.
+
+### Excel 97 flight simulator
+
+Excel 97 (version 8.0, in Office 97).
+
+On a blank worksheet press F5, go to the range X97:L97, and press Tab so M97 is active. Hold Ctrl+Shift and click the Chart Wizard button on the toolbar. You fly over a landscape: steer with the mouse, and use the mouse buttons to move forward and back. A distant obelisk scrolls the Excel credits. Esc leaves the flight. If DirectDraw is unavailable, Excel shows those credits as text instead of the flight. Later Excel releases do not include it.
+
+### Word 97 pinball
+
+Word 97 (in Office 97).
+
+In a new document type Blue with a capital B, select that word, and in Format then Font set the style to Bold and the color to Blue. Type one space after the word. Open Help, then About Microsoft Word, hold Ctrl+Shift, and click the Word logo. Z is the left flipper, M is the right flipper, and Esc returns to the document. Developer names scroll beside the table.
+
+### 3D Pinball Space Cadet hidden test
+
+3D Pinball for Windows - Space Cadet, in Plus! for Windows 95 and bundled with Windows NT 4.0, Windows 2000, Windows Me, and Windows XP.
+
+During a game, type hidden test in lowercase, including the space. A debug mode sticks the ball to the mouse pointer so you can drag it around the table. Space Cadet is the table Microsoft licensed from Full Tilt! Pinball. Windows Vista and later do not include the game.
+
+### Minesweeper xyzzy pixel
+
+Classic Minesweeper from the Windows Entertainment Pack, Windows 3.1, Windows 2000, and Windows XP.
+
+Start a game, type xyzzy, then press Shift+Enter. The single pixel at the top-left corner of the screen turns white when the pointer is over a safe square and black when it is over a mine. The name xyzzy comes from Colossal Cave Adventure. The cheat is not in the Minesweeper rewritten for Windows Vista and later. On Windows 95, Windows 98, and Windows NT 4.0 that corner pixel often stayed hidden while the usual Explorer desktop was running.
+
+### God Mode folder
+
+Windows Vista and later, including Windows 7, 8, 10, and 11. Not Windows XP.
+
+Create a new empty folder and name it GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}. Any words can stand in front of the dot; the GUID opens the All Tasks view of Control Panel, nicknamed God Mode. The icon changes to Control Panel and lists settings tasks in one place. Do not create this folder on 64-bit Windows Vista: Explorer is known to crash until the folder is removed. On some Windows 10 and Windows 11 builds the new name displays blank, and the shortcut still opens.
+
+### Telnet Star Wars
+
+Any computer with a telnet client, including the client that shipped with Windows.
+
+Run telnet towel.blinkenlights.nl. When that host accepts the connection it plays an ASCII animation of Star Wars Episode IV drawn by Simon Jansen. Towel nods to The Hitchhiker's Guide to the Galaxy, and blinkenlights is an old hacker joke. This is not a Microsoft feature. Windows Vista and later leave the Telnet Client turned off until you enable it, and the server is not always reachable. These hello scripts do not connect anywhere.
+
 ## SWE-agent for offensive cybersecurity (EnIGMA) <a name="enigma"></a>
 
 <img src="https://github.com/user-attachments/assets/84599168-11a7-4776-8a49-33dbf0758bb2" height="80px"></img>
